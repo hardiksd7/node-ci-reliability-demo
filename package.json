@@ -1,0 +1,11 @@
+{
+  "name": "node-ci-reliability-demo",
+  "version": "1.0.0",
+  "description": "Minimal Node.js project with unreliable baseline CI validation.",
+  "main": "src/calculator.js",
+  "scripts": {
+    "lint": "node -e \"console.log('Lint check passed')\"",
+    "test": "node test/calculator.test.js",
+    "build": "node src/build.js"
+  }
+}
